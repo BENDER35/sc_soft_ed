@@ -1,0 +1,56 @@
+# sc_soft_ed / SoftEducativo
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Instalador portable de software educativo básico y juegos didácticos para Linux, Windows y macOS. Portable installer for basic educational software and learning games for Linux, Windows and macOS.
+
+## Main files
+
+- `install-mac.sh`
+- `install.ps1`
+- `install.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/sc_soft_ed.git
+cd sc_soft_ed
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+git clone https://github.com/BENDER35/sc_soft_ed.git
+cd sc_soft_ed
+chmod +x install.sh install-mac.sh
+./install.sh --dry-run          # ver qué se instalaría
+./install.sh                    # instalar (pregunta antes de cada tienda)
+./install.sh --all-stores       # usar todas las tiendas detectadas
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/sc_soft_ed`
+- GitLab: `BENDER_5000/sc_soft_ed`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
