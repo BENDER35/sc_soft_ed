@@ -64,3 +64,9 @@ chmod +x install.sh install-mac.sh
 - **dry-run**: simulation that changes nothing.
 
 For more context: Instalador portable de software educativo básico y juegos didácticos para Linux, Windows y macOS. Portable installer for basic educational software and learning games for Linux, Windows and macOS..
+
+## Appendix: Windows
+
+1. Install WSL2 with `wsl --install` and work from the Ubuntu distribution.
+2. To sync mirrors from PowerShell, set `GITLAB_TOKEN` or `GH_TOKEN` and run the corresponding `.ps1` in `scripts/`.
+3. Verify with `git status` and `git ls-remote` on both platforms.
