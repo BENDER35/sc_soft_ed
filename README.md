@@ -1,4 +1,9 @@
-# sc_soft_ed / SoftEducativo
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_soft_ed
+- GitLab: https://gitlab.com/BENDER_5000/sc_soft_ed
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 [![ES](https://img.shields.io/badge/idoma-ES-es?style=flat-square)](README.md)
 [![EN](https://img.shields.io/badge/language-EN-en?style=flat-square)](README.md)
